@@ -1,0 +1,88 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  padding: 40px;
+  color: #333;
+}
+
+/* Container spacing */
+div {
+  margin-bottom: 20px;
+}
+
+/* Input + button row */
+input {
+  padding: 8px 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #6b8cff;
+}
+
+button {
+  padding: 8px 12px;
+  margin-left: 8px;
+  font-size: 15px;
+  background: #6b8cff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #b5b5b5;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  background: #5877ff;
+}
+
+/* Delete all guests button */
+#delete {
+  background: #ff5959;
+}
+
+#delete:hover {
+  background: #e14848;
+}
+
+/* Guest list styling */
+#guests {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+#guests li {
+  background: white;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Small delete button inside li */
+#guests li button {
+  background: #ff5d5d;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+#guests li button:hover {
+  background: #e14b4b;
+}
+
+/* No guest message */
+#no__guest__message {
+  font-style: italic;
+  opacity: 0.8;
+}
